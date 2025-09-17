@@ -1,5 +1,7 @@
 Follow these three steps to build the containers, populate the database, and run the server.
 
+Don't forget to populate your .env with whatever values you want before starting :)
+
 ### 1. Build the Docker Image
 
 Build the `web` service image using the Dockerfile.
