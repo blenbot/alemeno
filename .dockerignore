@@ -1,0 +1,8 @@
+.gitignore
+venv
+__pycache__
+*.pyc
+.vscode
+credit.egg-info
+build
+.env.template
